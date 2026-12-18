@@ -758,3 +758,9 @@ Respond with JSON only.
 
 * [Frank Fiegel](https://www.linkedin.com/in/punkpeye) (frank@glama.ai)
 * [Om Shree](https://www.linkedin.com/in/om-shree-04372118a/)
+
+## License
+
+This specification, including the prompts, is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit it as "Tool Definition Quality Score (TDQS) by Glama" with a link to [this repository](https://github.com/glama-ai/tool-definition-quality-score).
+
+"TDQS" refers to this specification. Scores produced with a modified rubric, prompts, or weights must not be called TDQS.
